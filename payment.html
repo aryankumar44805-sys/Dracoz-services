@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Payment</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="center">
+
+<div class="card">
+<h2>Pay via UPI</h2>
+
+<img class="qr"
+src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=upi://pay?pa=8393909925-5@ybl&pn=DracoStore">
+
+<input id="txn" placeholder="Transaction ID">
+<button onclick="submitPayment()">Submit Payment</button>
+</div>
+
+<script src="js/orders.js"></script>
+</body>
+</html>
